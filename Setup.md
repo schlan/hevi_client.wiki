@@ -71,7 +71,7 @@ Erstelle ein Verzeichnis namens `hevi` im  Homeverzeichnis von `root`
 Download der neuesten Clients Version:
 
 ```
-[pi@pi hevi]$ wget https://github.com/schlan/hevi_client/releases/download/v0.2.0/hevi-0.2.0-arm.tar.gz
+[pi@pi hevi]$ wget https://github.com/schlan/hevi_client/releases/download/v0.2.1/hevi-0.2.1-arm.tar.gz
 ```
 
 (Ich versuche den Link stets zu atkualisieren. Zur Sicherheit findet ihr [hier](https://github.com/schlan/hevi_client/releases) die Liste aller verfuegbaren Versionen.)
@@ -79,8 +79,8 @@ Download der neuesten Clients Version:
 Entpacken:
 
 ```
-[pi@pi hevi]$ tar -xvf hevi-0.2.0-arm.tar.gz
-[pi@pi hevi]$ ln -s hevi_0.2.0_arm/hevi hevi
+[pi@pi hevi]$ tar -xvf hevi-0.2.1-arm.tar.gz
+[pi@pi hevi]$ ln -s hevi_0.2.1_arm/hevi hevi
 ```
 
 #### Konfiguration des Clients
